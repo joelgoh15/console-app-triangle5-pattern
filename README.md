@@ -6,9 +6,9 @@
 <p>
   Technology stacks and approach used:
     <ul>
-      <li>.Net Framework 4.8</li>
-      <li>Console Application</li>
       <li>C#</li>
+      <li>Console Application</li>
+      <li>.Net Framework 4.8</li>
     </ul>
 </p>
 

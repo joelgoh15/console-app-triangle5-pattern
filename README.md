@@ -8,7 +8,7 @@
     <ul>
       <li>C#</li>
       <li>Console Application</li>
-      <li>.Net Framework 4.8</li>
+      <li>.NET Framework 4.8</li>
     </ul>
 </p>
 
